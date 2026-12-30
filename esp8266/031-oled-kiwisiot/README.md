@@ -1052,7 +1052,7 @@ The project can be extended by adding relay-based lighting control, additional s
 ## 📁 Project Structure
 
 ```text
-031-oled-display-kiwisiot/
+031-oled-kiwisiot/
 │
 ├── README.md
 │
